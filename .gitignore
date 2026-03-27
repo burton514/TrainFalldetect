@@ -1,1 +1,18 @@
-# Empty - track everything
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Large data directories
+Dataset/
+outputs/
+pose_npz/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db
